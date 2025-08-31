@@ -1,0 +1,63 @@
+-1-
+รายชื่อวัตถุดิบหรือผลิตภัณฑ์ที่เข้าข่ายเป็นอาหารใหม่
+
+วัตถุดิบที่ไม่มีประวัติใช้บริโภคเป็นอาหารมนุษย์ หรือวัตถุดิบ/ผลิตภัณฑ์ ที่ได้จากกระบวนการ
+ผลิตซึ่งไม่สอดคล้องกับเงื่อนไขของกฎหมายที่เกี่ยวข้อง เช่น ประกาศกระทรวงสาธารณสุขว่าด้วย วัตถุเจือปน
+อาหาร ประกาศกระทรวงสาธารณสุขว่าด้วย เอนไซม์สำหรับใช้ในการผลิตอาหาร หรือได้จากการผลิตด้วย
+เทคโนโลยีใหม่ หากถูกนำมาใช้เป็นส่วนประกอบหรือส่วนผสมในอาหาร หรือจำหน่ายเป็นอาหารโดยตรง
+
+วัตถุดิบ/ผลิตภัณฑ์นั้น เข้าข่ายเป็นอาหารใหม่ ตามประกาศกระทรวงสาธารณสุขว่าด้วย
+อาหารใหม่ (Novel food) ซึ่งต้องประเมินความปลอดภัยก่อนการอนุญาตให้นำมาใช้เป็นอาหารหรือ
+ส่วนประกอบของอาหาร ดังมีตัวอย่างต่อไปนี้
+ตาราง รายชื่อวัตถุดิบหรือผลิตภัณฑ์ที่เข้าข่ายเป็นอาหารใหม่
+
+|ลำดับที่|วัตถุดิบหรือผลิตภัณฑ์อาหาร|
+|---|---|
+|1|สารสกัดพลาสมาโลเจน (Plasmalogen) จากส่วนต่าง ๆ ของสัตว์|
+|2|สารสกัดเบต้ากลูแคนจากเห็ดกระดุมบราซิล ชื่อวิทยาศาสตร์ Agaricus blazei Murill|
+|3|สารสกัดเบต้ากลูแคนจากเชื้อรา ชื่อวิทยาศาสตร์ Ophiocordyceps dipterigena|
+|4|สารสกัดไฟโตอีน (Phytoene) และไฟโตฟลูอีน (Phytofluene) จากน้ำมันมะเขือเทศสีเหลือง ชื่อวิทยาศาสตร์ Lycopersicum esculentum|
+|5|ใยอาหาร (Larch Arabinogalactan) จากต้นลาช ชื่อวิทยาศาสตร์ Larix Laricina และ Larix Occidentalis|
+|6|ใยอาหารจากปล้อง (stalk) ไผ่ ชื่อวิทยาศาสตร์ Dendrocalamus asper|
+|7|อิลาสติน เปปไทด์จากส่วนต่าง ๆ ของสัตว์ (elastin peptide)|
+|8|สารสกัดจากเยื่อหุ้มเปลือกไข่ (Eggshell Membrane)|
+|9|สาหร่ายและสารสกัดจากสาหร่าย ชื่อวิทยาศาสตร์ Tetraselmis chuii|
+|10|สารสกัดจากเมล็ดพุทราจีน ชื่อวิทยาศาสตร์ Ziziphus jujuba Mil.|
+|11|สารสกัดจากใบเฟิร์น ชื่อวิทยาศาสตร์ Polypodium leucotomos|
+|12|พืช ชื่อวิทยาศาสตร์ Lemna minor และสารสกัดจากพืช|
+|13|สารสกัดจากไม้โอ๊ค ชื่อวิทยาศาสตร์ Quercus robur|
+|14|สารสกัดเมล็ดและเปลือกลำไย ชื่อวิทยาศาสตร์ Dimocarpus longan Lour.|
+|15|เห็ดนมเสือ (Tiger milk mushroom) ชื่อวิทยาศาสตร์ Lignosus rhinocerotis (Cooke) Ryvarden และสารสกัดจากเห็ดนมเสือ|
+|16|สารสกัดจากหงอนไก่ (Rooster comb extract)|
+|17|รังไหมและสารสกัดจากรังไหม (Cocoon extract)|
+|18|สารอัลลูโลส (Allulose)|
+|19|สารเซลโลไบโอส (Cellobiose)|
+|20|กรดไฮยาลูโรนิก (hyaluronic acid)|
+|21|วิตามินเค2 ผลิตด้วยวิธีสังเคราะห์|
+|22|Magnesium L-threonate monohydrate (MgT)|
+|23|Methyl Sulfonyl Methane (MSM)|
+|24|5-Aminolevulinic acid phosphate (5-ALA phosphate)|
+|25|Beta-Nicotinamide Mononucleotide (NMN)|
+
+-2-
+รายชื่อวัตถุดิบหรือผลิตภัณฑ์ที่ไม่อนุญาตให้ใช้เป็นส่วนประกอบของอาหาร
+
+พืชหรือสมุนไพรหรือผลิตภัณฑ์ที่มีพืชดังกล่าวเป็นส่วนประกอบ โดยพืชหรือสมุนไพรนั้นไม่มี
+ประวัติการบริโภคเป็นอาหาร หรือมีประวัติการเป็นส่วนประกอบในยาแผนโบราณ หรือมีสารสำคัญซึ่งส่งผล
+ระดับฮอร์โมน ผลต่อระบบการทำงานของร่างกายเป็นการเฉพาะ อาจมีข้อมูลการจำหน่ายเป็นผลิตภัณฑ์เสริม
+อาหารในต่างประเทศด้วยหรือไม่ก็ตาม
+
+พืชหรือสมุนไพรหรือผลิตภัณฑ์ที่มีพืชดังกล่าวเป็นส่วนประกอบ ไม่จัดเป็น “อาหาร” ตาม
+พระราชบัญญัติอาหาร พ.ศ. 2522 ดังมีตัวอย่างต่อไปนี้
+ตาราง รายชื่อวัตถุดิบหรือผลิตภัณฑ์ที่ไม่อนุญาตให้ใช้เป็นส่วนประกอบของอาหาร
+
+|ลำดับที่|วัตถุดิบหรือผลิตภัณฑ์อาหาร|เหตุผลสนับสนุน|เอกสารอ้างอิง|
+|---|---|---|---|
+|1|Shilajit|ไม่มีประวัติการบริโภคเป็นอาหาร แต่มีสรรพคุณในเชิงบำบัด บรรเทา หรือรักษาโรคในทางการแพทย์แผนโบราณ และตำรับอายุรเวช ประกอบกับมีวัตถุประสงค์ในการบริโภคเพื่อปรับสมดุลฮอร์โมน ซึ่งสอดคล้องกับผลการศึกษาในมนุษย์ที่แสดงให้เห็นว่าการบริโภค Shilajit มีผลต่อระดับฮอร์โมนในร่างกาย|1. Agarwal, Suraj P., et al. "Shilajit: a review." Phytotherapy Research: An International Journal Devoted to Pharmacological and Toxicological Evaluation of Natural Product Derivatives 21.5 (2007): 401-405.\|2. Biswas, Tuhin Kanti, et al. "Clinical evaluation of spermatogenic activity of processed Shilajit in oligospermia." Andrologia 42.1 (2010): 48-56.\|3. Pandit, S., et al. "Clinical evaluation of purified Shilajit on testosterone levels in healthy volunteers." Andrologia 48.5 (2016): 570-575.|
+|2|โสมอินเดีย ชื่อวิทยาศาสตร์ Withania somnifera (L.) Dunal|ไม่มีประวัติการบริโภคเป็นอาหาร แต่มีสรรพคุณในเชิงบำบัด บรรเทา หรือรักษาโรคตามตำรับอายุรเวช ประกอบกับมีวัตถุประสงค์ในการบริโภคเพื่อเสริมสร้างภูมิคุ้มกัน ช่วยลดความ|-3-|
+|||กังวล และพักผ่อนได้ดีขึ้น นอกจากนี้ ผลการศึกษาในมนุษย์แสดงให้เห็นว่าการได้รับสารสกัดโสมอินเดียมีผลต่อระดับฮอร์โมนในร่างกาย|1. Vineet, K. S., et al. "Adulteration of Ashwagandha (Withania somnifera) roots, and extracts." Botanical Adulterants Prevention Bulletin Austin, TX: ABC-AHP-NCNPR Botanical Adulterants Prevention Program (2018): 1-7.\|2. Ayurvedic Pharmacopoeia of India Part- 1 Volume - 1 Government of India Minstry of health and family welfare Department of Ayush P.19-20.|
+|3|พืชชื่อวิทยาศาสตร์ Hovenia dulcis Thunberg|พืชและสารสกัดจากพืชดังกล่าว ไม่จัดเป็น “อาหาร” ไม่มีประวัติการบริโภคเป็นอาหาร แต่พบประวัติการใช้เพื่อบรรเทาอาการเมาค้างจากการดื่มแอลกอฮอล์และลดการเป็นพิษของแอลกอฮอล์ที่มีต่อตับ|1. Xu, B. J., Y. N. Zheng, and C. K. Sung. "Natural medicines for alcoholism treatment: a review." Drug and alcohol review 24.6 (2005): 525-536.\|2. Hyun, Tae Kyung, et al. "Hovenia dulcis-an Asian traditional herb." Planta medica 76.10 (2010): 943-949.\|3. EFSA Panel on Nutrition, Novel Foods and Food Allergens (NDA), et al. "Safety of hot water extract of fruits and peduncles of Hovenia dulcis as a novel food pursuant to Regulation 1 (EU) 2015/2283." EFSA Journal 18.8 (2020): e06196.|
+|4|รูบาร์บ (Rhubarb, Rhapontic Rhubarb และ Siberian Rhubarb) มีชื่อวิทยาศาสตร์คือ Rheum rhaponticum L. ชื่อพ้อง Rheum rhaponticum Herder|ไม่มีประวัติการบริโภคเป็นอาหาร แต่มีประวัติการใช้เป็นยาสำหรับรักษาหรือบรรเทาอาการผู้หญิงวัยทอง หรือบรรเทาอาการวัยหมดประจำเดือน นอกจากนี้ พบรายงานผลข้างเคียงจากการบริโภคสารสกัดจากรากรูบาร์บ เช่น ภาวะภูมิไวเกิน อาการที่เกี่ยวกับระบบทางเดินอาหาร และอาการซึ่งสัมพันธ์กับวัยหมดประจำเดือน เช่น ร้อน|-4-|
+||||วูบวาบและเหงื่อออก|
+|5|เมลาโทนิน (melatonin)|เป็นฮอร์โมน ที่หากได้รับติดต่อกัน จะก่อให้เกิดการกระตุ้นการทำงานของร่ายกายและส่งผลอันตรายได้ ประกอบกับผลิตภัณฑ์ที่มีส่วนประกอบของเมลาโทนิน ส่วนมากมีวัตถุประสงค์การจำหน่าย เพื่อช่วยในการนอนหลับ เมลาโทนินเป็นส่วนประกอบในตำรับยาควบคุมพิเศษ อนุญาตให้ใช้เฉพาะในโรงพยาบาลเท่านั้น เพื่อใช้รักษาอาการนอนไม่หลับปฐมภูมิ (Primary insomnia) ในระยะสั้น ใน ผู้ป่วยที่มีอายุตั้งแต่ 55 ปีขึ้นไป|1. กัญญ์สิริ อภินันทนกูล. บทความเผยแพร่ความรู้สู่ประชาชน: เมลาโทนิน (melatonin) ตัวช่วยในการนอนหลับยอดฮิต. คณะเภสัชศาสตร์ มหาวิทยาลัยมหิดล (เข้าถึง https://pharmacy.mahidol.ac.th/th/knowledge/article/520/%E0%B9%80%E0%B8%A1%E0%B8%A5%E0%B8%B2%E0%B9%82%E0%B8%97%E0%B8%99%E0%B8%B4%E0%B8%99/)\|2. กรนิกา ยานการ, อารยา องค์เอี่ยม, พงศ์ธารา วิจิตเวชไพศาล. เมลาโทนิน: เหมาะสมหรือยังที่จะนำมาใช้ในวิสัญญี. วิสัญญีสาร 2562; 45(2). (เข้าถึง file:///C:/Users/Asus/Downloads/184169-Article%20Text-533354-1-10-20190419.pdf)\|3. สำนักงานการวิจัยแห่งชาติ (วช.). ผลข้างเคียงจากอาหารเสริม "เมลาโทนิน" (เข้าถึง https://dric.nrct.go.th/index.php?/News/DetailKnowledge/592)|
+|6|ผลิตภัณฑ์ซึ่งมีสูตรประกอบด้วย Houttuynia cordata, Isatis tinctoria, Scutellaria baicalensis, Trichosanthes kirilowii, Schizonepeta tenuifolia, Morus alba, Mentha haplocalyx, Magnolia officinalis, Saposhnikovia divaricate และ Glycyrrhiza uralensis|สาธารณรัฐจีน (ไต้หวัน) จัดผลิตภัณฑ์ซึ่งมีสูตรส่วนประกอบดังกล่าวเป็น ยาสมุนไพร (Traditional Chinese medicine;TCM) โดยมีวัตถุประสงค์เพื่อใช้ในการรักษาโรคโควิด-19 และมีการกำกับดูแลภายใต้กฎหมายยา|Tsai, Keng-Chang, et al. "A traditional Chinese medicine formula NRICM101 to target COVID-19 through multiple pathways: a bedside-to-bench study." Biomedicine & Pharmacotherapy 133 (2021): 111037.|
